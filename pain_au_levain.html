@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pain au levain</title>
+<style>
+:root {
+  --bg: #fbf7f2;
+  --card: #ffffff;
+  --text: #1f1f1f;
+  --muted: #6b6b6b;
+  --accent: #5a3e2b;
+  --shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 18px 60px;
+}
+header {
+  background: linear-gradient(180deg, #fff 0%, rgba(255,255,255,.6) 100%);
+  border-radius: 16px;
+  padding: 20px 18px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0,0,0,.06);
+}
+h1 { margin: 0 0 6px; color: var(--accent); font-size: 2rem; }
+.subtitle { margin: 0; color: var(--muted); }
+section {
+  margin-top: 18px;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0,0,0,.06);
+}
+h2 { margin: 0 0 10px; color: var(--accent); font-size: 1.35rem; }
+h3 { margin: 16px 0 8px; color: var(--accent); font-size: 1.1rem; }
+ul, ol { margin: 8px 0 0 18px; }
+.note {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: rgba(90,62,43,.06);
+  border-left: 4px solid rgba(90,62,43,.35);
+  border-radius: 10px;
+  color: #3a2a1f;
+}
+.gallery {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+figure {
+  margin: 0;
+  background: rgba(0,0,0,.02);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,.06);
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+figcaption {
+  padding: 10px 12px;
+  font-size: .92rem;
+  color: var(--muted);
+}
+.kpis {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.kpi {
+  background: rgba(0,0,0,.02);
+  border: 1px solid rgba(0,0,0,.06);
+  border-radius: 14px;
+  padding: 12px;
+}
+.kpi b { color: var(--accent); }
+footer {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: .95rem;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>🍞 Pain au levain</h1>
+  <p class="subtitle">Recette illustrée — levain, pétrissage, façonnage, cuisson… et quelques variantes (baguette & focaccia)!</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>Poids final</b><br>≈ 1,25 kg</div>
+    <div class="kpi"><b>Hydratation</b><br>420 g (débutant) → 450 g (expert)</div>
+    <div class="kpi"><b>Temps</b><br>Levain 4–5 h • Pousse 6–8 h • Apprêt 45 min</div>
+  </div>
+</header>
+
+<section>
+  <h2>🌱 Le levain (base & rafraîchi)</h2>
+  <p>Le levain doit être <b>plutôt liquide</b>, avec une texture proche d’une pâte à gaufres.</p>
+
+  <h3>Rafraîchir le levain</h3>
+  <ol>
+    <li>Sortir le bocal de levain du réfrigérateur.</li>
+    <li>Dans un grand bocal propre, mélanger <b>150 g d’eau</b> avec <b>150 g de farine d’épeautre claire</b>.</li>
+    <li>Ajouter le <b>reste du levain de la veille</b> (≈ <b>250 g</b>), puis mélanger.</li>
+    <li>Laisser fermenter <b>4 à 5 heures</b>, jusqu’à ce que le volume <b>double</b>.</li>
+  </ol>
+
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194439.jpg" alt="Le levain devra au minimum doubler">
+  <figcaption>Le levain devra au minimum doubler</figcaption>
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210813_115841.jpg" alt="Niveau atteint">
+  <figcaption>Niveau atteint</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/20150516_212215.jpg" alt="Levain en grande forme">
+  <figcaption>Levain en grande forme</figcaption>
+</figure>
+
+</div>
+</section>
+
+<section>
+  <h2>🥣 Préparation de la pâte</h2>
+
+  <h3>Ingrédients</h3>
+  <ul>
+    <li><b>Eau</b> : 420 g (débutant) ou 450 g (expert)</li>
+    <li><b>Sel</b> : ~10 g (selon goût)</li>
+    <li><b>Levain</b> : 225 g</li>
+    <li><b>Farine bio</b> : 750 g (riche en gluten; commencer avec de la blanche)</li>
+  </ul>
+
+  <div class="note">
+    Plus il y a d’eau, plus la mie sera aérée — mais la pâte devient plus délicate à manipuler (risque d’affaissement).
+  </div>
+
+  <h3>Étapes</h3>
+  <ol>
+    <li>Mélanger l’eau, le levain et le sel.</li>
+    <li>Ajouter la farine, puis pétrir au robot <b>12 minutes</b>.</li>
+    <li>Couvrir d’un linge humide.</li>
+    <li>Remettre le levain au frigo pour le prochain pain (2 à 5 jours).</li>
+    <li>Laisser lever la pâte <b>6 à 8 heures</b> (jusqu’à ce qu’elle ait bien gonflé).</li>
+  </ol>
+
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_193833.jpg" alt="Fin de première levée">
+  <figcaption>Fin de première levée</figcaption>
+</figure>
+</div>
+</section>
+
+<section>
+  <h2>🧺 Façonnage & apprêt</h2>
+  <ol>
+    <li>Fariner le plan de travail.</li>
+    <li>Renverser la pâte <b>sans l’écraser</b>.</li>
+    <li>Façonner en gardant un maximum de gaz à l’intérieur.</li>
+    <li>Déposer dans un panier (banneton) fariné et laisser pousser <b>45 minutes</b>.</li>
+  </ol>
+
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_193941.jpg" alt="Façonnage 1">
+  <figcaption>Façonnage 1</figcaption>
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194058.jpg" alt="Façonnage 2">
+  <figcaption>Façonnage 2</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194103.jpg" alt="Façonnage 3">
+  <figcaption>Façonnage 3</figcaption>
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194135.jpg" alt="Façonnage 4">
+  <figcaption>Façonnage 4</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194141.jpg" alt="Façonnage 5">
+  <figcaption>Façonnage 5</figcaption>
+</figure>
+
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_203541.jpg" alt="Fin de deuzième levée">
+  <figcaption>Fin de deuxième levée</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+</div>
+</section>
+
+<section>
+  <h2>🔥 Cuisson</h2>
+  <h3>Préparation du four</h3>
+  <ol>
+    <li>Préchauffer le four au maximum (chez moi : <b>280 °C</b>) pendant <b>20 à 30 minutes</b>.</li>
+    <li>Installer : une <b>pierre</b> (ou plaque) et un récipient métallique en bas pour l’eau (vapeur).</li>
+  </ol>
+
+  <h3>Cuisson</h3>
+  <ol>
+    <li>Déposer le pain sur une <b>plaque fine en aluminium froide</b> (ne pas la préchauffer).</li>
+    <li>Inciser (grigner) au couteau.</li>
+    <li>Enfourner, puis verser env. <b>1,5 dl d’eau</b> dans le récipient pour créer de la vapeur.</li>
+    <li>Cuire <b>20 min à 280 °C</b>.</li>
+    <li>Ouvrir brièvement le four (≈ <b>3 s</b>) pour évacuer la vapeur.</li>
+    <li>Baisser à <b>230 °C</b> et cuire encore <b>30 min</b>.</li>
+  </ol>
+
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194326.jpg" alt="Infrastructure de cuisson 1">
+  <figcaption>Infrastructure de cuisson</figcaption>
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_194335.jpg" alt="Infrastructure de cuisson 2">
+  <figcaption>Infrastructure de cuisson</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_203627.jpg" alt="Pain sur une plaque en alu">
+  <figcaption>Pain sur une plaque en alu</figcaption>
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_203634.jpg" alt="Inciser au couteau.">
+  <figcaption>Inciser au couteau.</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_203656.jpg" alt="Cuisson à 280°C">
+  <figcaption>Cuisson à 280°C</figcaption>
+</figure>
+
+
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_211558.jpg" alt="Cuisson à 230°C">
+  <figcaption>Cuisson à 230°C</figcaption>
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20210826_212902.jpg" alt="Résultat après 50 minutes">
+  <figcaption>Résultat après 50 minutes</figcaption>
+</figure>
+</div>
+</section>
+
+<section>
+  <h2>🥖 Exemples de réalisations</h2>
+
+  <h3>Baguettes au levain</h3>
+  <p>Même pâte, façonnée en baguettes (pousse plus courte et grignes plus longues).</p>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20181103_084044.jpg" alt="Baguettes 1">
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20181103_090255.jpg" alt="Baguettes 2">
+</figure>
+</div>
+
+  <h3>Focaccia au levain</h3>
+  <p>Variante “pizza” : pâte plus huileuse, étalée sur plaque, creusée aux doigts, puis garnie (huile d’olive, romarin, etc.).</p>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20200425_103333.jpg" alt="Focaccia 1">
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20200425_120849.jpg" alt="Focaccia 2">
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20200425_121824.jpg" alt="Focaccia 3">
+</figure>
+</div>
+
+  <h3>Autres pains</h3>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/20150411_075404.jpg" alt="Autres réalisations 1">
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20190511_094428.jpg" alt="Autres réalisations 2">
+</figure>
+
+</div>
+  <div class="gallery">
+
+<figure>
+  <img loading="lazy" src="images/IMG_20191224_124215.jpg" alt="Autres réalisations 3">
+</figure>
+
+<figure>
+  <img loading="lazy" src="images/IMG_20200330_213525.jpg" alt="Autres réalisations 4">
+</figure>
+</div>
+</section>
+
+<footer>
+  Bon appétit — et bons pains! 🥖✨
+</footer>
+
+</main>
+</body>
+</html>
